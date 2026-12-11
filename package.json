@@ -73,7 +73,7 @@
   "license": "MIT",
   "types": "./src/index.ts",
   "dependencies": {
-    "@opencode/plugin": "^2.2.7"
+    "@opencode/plugin": "^2.5.1"
   },
   "overrides": {
     "seroval": "^1.6.11",
